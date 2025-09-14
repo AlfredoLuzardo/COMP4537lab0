@@ -1,0 +1,73 @@
+/* Style for remove button */
+.remove-btn {
+	background-color: #f57c1f;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 8px 18px;
+	font-size: 1em;
+	font-family: Arial, sans-serif;
+	cursor: pointer;
+	margin-left: 10px;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+	transition: background 0.2s;
+}
+.remove-btn:hover {
+	background-color: #e86c0f;
+}
+
+/* Style for read-note divs and text areas */
+.read-note, textarea {
+	background-color: #3366cc;
+	color: #fff;
+	padding: 20px 10px;
+	border-radius: 4px;
+	margin: 10px 0;
+	font-size: 1.2em;
+	text-align: left;
+	box-sizing: border-box;
+	font-family: Arial, sans-serif;
+}
+
+.read-note {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Style for note container */
+.note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+}
+
+/* Style for add button container */
+#addButtonContainer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Style for add button */
+#addButtonContainer button {
+    font-size: 1.2em;
+    border-radius: 4px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+#backBtn {
+    font-size: 1.2em;
+    border-radius: 4px;
+    border: none;
+    background-color: #f57c1f;
+    color: white;
+    cursor: pointer;
+}
