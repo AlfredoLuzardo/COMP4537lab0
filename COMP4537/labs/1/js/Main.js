@@ -110,7 +110,10 @@ export default class Main {
     pullNotesForReading(container) {
         container.innerHTML = CLEAR_NOTES;
 
-        Object.keys(localStorage).forEach((key) => {
+        const keys = Object.keys(localStorage);
+        keys.sort((a, b) => new Date(a) - new Date(b));
+
+        keys.forEach((key) => {
             const value       = localStorage.getItem(key);
             const readNoteDiv = document.createElement(READ_NOTE_DIV_TYPE);
 
